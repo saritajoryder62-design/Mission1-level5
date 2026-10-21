@@ -1,0 +1,28 @@
+.footer {
+  background-color: #0a2240;
+  color: #ffffff;
+  margin-top: auto;
+}
+
+.stripe {
+  height: 6px;
+  background-color: #f28c28;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.note {
+  margin: 0 0 6px;
+  font-weight: 500;
+}
+
+.small {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
