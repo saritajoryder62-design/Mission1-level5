@@ -1,0 +1,48 @@
+.insurance {
+  margin-top: 40px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.heading {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+.columns {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.benefitsTitle {
+  margin: 0 0 8px;
+  text-decoration: underline;
+}
+.benefits {
+  margin: 0;
+  padding-left: 20px;
+  list-style: circle;
+}
+.logo {
+  width: 160px;
+  max-width: 100%;
+  height: auto;
+}
+.insurance a {
+  color: #0073cf;
+}
+.insurance a.faqButton {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 28px;
+  color: #ffffff;
+  background-color: #0073cf;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.insurance a.faqButton:hover,
+.insurance a.faqButton:focus-visible {
+  background-color: #005ba3;
+}

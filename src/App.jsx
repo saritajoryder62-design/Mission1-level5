@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ImageUpload from "./components/ImageUpload";
 import ResultCard from "./components/ResultCard";
+import InsuranceInfo from "./components/InsuranceInfo";
 import "./App.css";
 
 function App() {
@@ -15,7 +16,7 @@ function App() {
   function handleImageSelect(selectedFile) {
     setFile(selectedFile);
     setPreviewUrl(URL.createObjectURL(selectedFile));
-    setResult(null); // clear the old result when a new photo is chosen
+    setResult(null); // this will clear the old result when a new photo is chosen
     setError("");
   }
 
@@ -28,7 +29,6 @@ function App() {
     setError("");
     setIsLoading(true);
 
-    // FAKE result for now — we'll replace this with the real Azure call later
     setTimeout(() => {
       setResult({ tagName: "SUV", probability: 0.94 });
       setIsLoading(false);
@@ -58,12 +58,14 @@ function App() {
         </section>
 
         <section id="about">
-          <h2>About</h2>
+          <h2>Instructions</h2>
           <p>
             Upload a photo of a car and the app identifies its type (sedan, SUV
             or truck). Later, this could feed into a premium calculation.
           </p>
         </section>
+
+        <InsuranceInfo />
       </main>
 
       <Footer />

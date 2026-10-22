@@ -1,3 +1,14 @@
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, "Segoe UI", Arial, sans-serif;
+  color: #1a1a1a;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
 main {
   max-width: 560px;
   margin: 40px auto;
@@ -16,14 +27,14 @@ button {
   font-size: 1rem;
   font-weight: 600;
   color: white;
-  background-color: #1d4ed8;
+  background-color: #c0143c;
   border: none;
   border-radius: 8px;
   cursor: pointer;
 }
 
 button:hover {
-  background-color: #1e40af;
+  background-color: #9e1030;
 }
 
 button:disabled {
