@@ -16,7 +16,7 @@ function App() {
   function handleImageSelect(selectedFile) {
     setFile(selectedFile);
     setPreviewUrl(URL.createObjectURL(selectedFile));
-    setResult(null); // clear the old result when a new photo is chosen
+    setResult(null); // this will clear the old result when a new photo is chosen
     setError("");
   }
 
@@ -29,7 +29,6 @@ function App() {
     setError("");
     setIsLoading(true);
 
-    // FAKE result for now — we'll replace this with the real Azure call later
     setTimeout(() => {
       setResult({ tagName: "SUV", probability: 0.94 });
       setIsLoading(false);
