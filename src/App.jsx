@@ -20,19 +20,36 @@ function App() {
     setError("");
   }
 
-  function handleCheck() {
+  async function handleCheck() {
     if (!file) {
       setError("Please choose a photo first.");
       return;
     }
 
     setError("");
+    setResult(null);
     setIsLoading(true);
 
-    setTimeout(() => {
-      setResult({ tagName: "SUV", probability: 0.94 });
+    // send the photo to the Netlify function, which passes it on to Azure
+    try {
+      const response = await fetch("/api/classify-car", {
+        method: "POST",
+        headers: { "Content-Type": file.type || "application/octet-stream" },
+        body: file,
+      });
+      const data = await response.json();
+
+      if (!response.ok) {
+        setError(data.error || "Something went wrong. Please try again.");
+        return;
+      }
+
+      setResult(data);
+    } catch {
+      setError("Could not reach the car checker. Please try again.");
+    } finally {
       setIsLoading(false);
-    }, 1000);
+    }
   }
 
   return (
