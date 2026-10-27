@@ -1,0 +1,86 @@
+.contact {
+  margin-top: 40px;
+}
+
+.heading {
+  margin: 0 0 4px;
+  font-size: 1.3rem;
+}
+
+.intro {
+  margin: 0 0 16px;
+  color: #374151;
+}
+
+.notice {
+  margin: 0 0 24px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #f3f4f6;
+  color: #374151;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.optional {
+  font-weight: 400;
+  color: #4b5563;
+}
+
+.input {
+  padding: 10px 12px;
+  font: inherit;
+  border: 1px solid #6b7280;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.input:focus-visible {
+  outline: 3px solid #0073cf;
+  outline-offset: 2px;
+  border-color: #0073cf;
+}
+
+.textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.vehicle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.success {
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #ecfdf5;
+  border: 1px solid #10b981;
+}
+
+.error {
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #fef2f2;
+  border: 1px solid #ef4444;
+  color: #b91c1c;
+}
