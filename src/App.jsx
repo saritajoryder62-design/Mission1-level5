@@ -4,6 +4,7 @@ import Footer from "./components/Footer";
 import ImageUpload from "./components/ImageUpload";
 import ResultCard from "./components/ResultCard";
 import InsuranceInfo from "./components/InsuranceInfo";
+import ContactForm from "./components/ContactForm";
 import { prepareImage } from "./utils/prepareImage";
 import "./App.css";
 
@@ -81,6 +82,10 @@ function App() {
 
         <section id="result">
           <ResultCard result={result} isLoading={isLoading} error={error} />
+        </section>
+
+        <section id="contact">
+          <ContactForm result={result} />
         </section>
 
         <section id="about">
