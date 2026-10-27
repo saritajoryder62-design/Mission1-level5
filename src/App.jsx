@@ -4,6 +4,7 @@ import Footer from "./components/Footer";
 import ImageUpload from "./components/ImageUpload";
 import ResultCard from "./components/ResultCard";
 import InsuranceInfo from "./components/InsuranceInfo";
+import { prepareImage } from "./utils/prepareImage";
 import "./App.css";
 
 function App() {
@@ -30,12 +31,20 @@ function App() {
     setResult(null);
     setIsLoading(true);
 
-    // send the photo to the Netlify function, which passes it on to Azure
     try {
+      // shrink and convert to JPG first, so Azure accepts the photo
+      const photo = await prepareImage(file);
+
+      if (!photo) {
+        setError("This photo type isn't supported. Please use a JPG or PNG.");
+        return;
+      }
+
+      // send the photo to the Netlify function, which passes it on to Azure
       const response = await fetch("/api/classify-car", {
         method: "POST",
-        headers: { "Content-Type": file.type || "application/octet-stream" },
-        body: file,
+        headers: { "Content-Type": "image/jpeg" },
+        body: photo,
       });
       const data = await response.json();
 
